@@ -1,3 +1,6 @@
+> ⚠️ This repository is source-available but NOT open source.
+> All rights reserved. Contact dowdaxton@gmail.com for licensing.
+> 
 # Automation Script Suite
 
 A collection of production-ready Python scripts for file management, web scraping, and report generation.
